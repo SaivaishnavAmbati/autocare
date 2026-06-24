@@ -1,0 +1,278 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #111111;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #666666;
+}
+
+a {
+  color: #0056b3;
+  text-decoration: underline;
+}
+a:hover {
+  color: #003773;
+}
+
+/* Simple flat panels and cards */
+.glass-panel, .glass-card, .panel, .card {
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+/* Form inputs */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.glass-input, input[type="text"], input[type="email"], input[type="password"], input[type="datetime-local"], input[type="tel"], input[type="number"], select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.glass-input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #0056b3;
+}
+
+/* Flat simple buttons */
+.btn, button, input[type="submit"] {
+  background-color: #0056b3;
+  color: #ffffff;
+  padding: 8px 16px;
+  border: 1px solid #004085;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn:hover, button:hover {
+  background-color: #004085;
+}
+
+.btn-secondary {
+  background-color: #f0f0f0;
+  color: #333333;
+  border-color: #cccccc;
+}
+.btn-secondary:hover {
+  background-color: #e0e0e0;
+  color: #111111;
+}
+
+.btn-success {
+  background-color: #218838;
+  color: #ffffff;
+  border-color: #1e7e34;
+}
+.btn-success:hover {
+  background-color: #1e7e34;
+}
+
+.btn-danger {
+  background-color: #c82333;
+  color: #ffffff;
+  border-color: #bd2130;
+}
+.btn-danger:hover {
+  background-color: #bd2130;
+}
+
+.btn:disabled, button:disabled {
+  background-color: #cccccc;
+  border-color: #bbbbbb;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+/* Layout helpers */
+.flex-row, .flex-between {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flex-between {
+  justify-content: space-between;
+}
+
+.grid-cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.grid-cols-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.grid-cols-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  .grid-cols-2, .grid-cols-3, .grid-cols-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mt-sm { margin-top: 10px; }
+.mt-md { margin-top: 15px; }
+.mt-lg { margin-top: 25px; }
+.mb-sm { margin-bottom: 10px; }
+.mb-md { margin-bottom: 15px; }
+.mb-lg { margin-bottom: 25px; }
+.w-full { width: 100%; }
+
+/* Table styling */
+.table-container {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+.custom-table, table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.custom-table th, table th {
+  background-color: #f0f0f0;
+  border: 1px solid #cccccc;
+  padding: 8px 12px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.custom-table td, table td {
+  border: 1px solid #cccccc;
+  padding: 8px 12px;
+}
+
+.custom-table tr:hover td {
+  background-color: #f9f9f9;
+}
+
+/* Badges */
+.badge {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.badge-pending {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.badge-assigned {
+  background-color: #17a2b8;
+  color: #ffffff;
+}
+
+.badge-progress {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.badge-success {
+  background-color: #28a745;
+  color: #ffffff;
+}
+
+.error-alert, .alert-danger {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  color: #721c24;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.success-alert, .alert-success {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+/* Simple credit card mockup */
+.glass-credit-card {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f8fafc;
+  max-width: 320px;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.glass-credit-card-chip {
+  width: 35px;
+  height: 25px;
+  background-color: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.glass-credit-card-number {
+  font-family: monospace;
+  font-size: 18px;
+  color: #333333;
+  text-align: center;
+}
+
+.glass-credit-card-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #666666;
+}
+
+.glass-credit-card-holder {
+  font-weight: bold;
+}
